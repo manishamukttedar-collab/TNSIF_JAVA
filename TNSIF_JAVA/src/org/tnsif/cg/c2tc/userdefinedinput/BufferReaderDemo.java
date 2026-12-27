@@ -6,13 +6,13 @@ public class BufferReaderDemo {
 
 	public static void main(String[] args) throws IOException 
 	{
-		BufferedReader br=new BufferedReader(new FileReader ("C:\\Users\\manis\\OneDrive\\Desktop\\textformat.txt"));
+		BufferedReader br=new BufferedReader(new FileReader ("C:\\Users\\manis\\OneDrive\\Desktop\\today.txt"));
 		String data=" ";
 		while((data=br.readLine())!=null)
 		{
 			System.out.println(data);
 		}
-		br.close();
+		br.close(); 
 
 	}
 

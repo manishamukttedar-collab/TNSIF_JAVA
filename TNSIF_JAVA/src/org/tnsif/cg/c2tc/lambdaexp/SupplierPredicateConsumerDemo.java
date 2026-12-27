@@ -1,4 +1,4 @@
-package org.tnsif.cg.c2tc.LambaExp;
+package org.tnsif.cg.c2tc.lambdaexp;
 
 
 import java.util.function.Consumer;
